@@ -128,7 +128,7 @@
         <div class="gap-title">${esc(g.title)}</div>
         <div class="gap-tagline">${esc(g.tagline)}</div>
         <div class="bottomrow">
-          <a class="take" href="suggest.html?subject=Take%20%E2%84%96${String(g.number).padStart(3, '0')}" title="claim via the github thread">take it</a>
+          <a class="take" href="gap.html?id=${g.number}#attempts" title="go to the attempt panel">take it</a>
           <a href="gap.html?id=${g.number}">open brief →</a>
         </div>
       </div>`).join("") || (document.getElementById("empty").style.display = "block");
