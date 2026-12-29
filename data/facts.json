@@ -1,0 +1,1114 @@
+{
+ "provenance": {
+  "atlas_repo": "https://github.com/0xSero/homeless-atlas",
+  "atlas_commit": "d556617c14d7be0591cfe66a7ce65b76486bce1b",
+  "report": "reports/los-angeles.md (generated 2026-11-21)",
+  "built": "2026-12-29",
+  "note": "Programme, recipient, organisation and institution tables are parsed verbatim from the published brief; PIT, geometry and coordinates come from the atlas raw JSONL. Parity asserted against the brief's headline figures."
+ },
+ "coc": {
+  "code": "CA-600",
+  "name": "Los Angeles City & County CoC"
+ },
+ "pit": [
+  {
+   "year": 2007,
+   "total": 47862,
+   "sheltered": 11442,
+   "unsheltered": 36420,
+   "chronic": 19031,
+   "veterans": null
+  },
+  {
+   "year": 2008,
+   "total": 47862,
+   "sheltered": 11442,
+   "unsheltered": 36420,
+   "chronic": 19031,
+   "veterans": null
+  },
+  {
+   "year": 2009,
+   "total": 33243,
+   "sheltered": 14050,
+   "unsheltered": 19193,
+   "chronic": 7661,
+   "veterans": null
+  },
+  {
+   "year": 2010,
+   "total": 33243,
+   "sheltered": 14050,
+   "unsheltered": 19193,
+   "chronic": 7661,
+   "veterans": null
+  },
+  {
+   "year": 2011,
+   "total": 34622,
+   "sheltered": 16882,
+   "unsheltered": 17740,
+   "chronic": 9640,
+   "veterans": 6281
+  },
+  {
+   "year": 2012,
+   "total": 31553,
+   "sheltered": 13813,
+   "unsheltered": 17740,
+   "chronic": 7930,
+   "veterans": 4521
+  },
+  {
+   "year": 2013,
+   "total": 35524,
+   "sheltered": 12934,
+   "unsheltered": 22590,
+   "chronic": 8702,
+   "veterans": 4007
+  },
+  {
+   "year": 2014,
+   "total": 34393,
+   "sheltered": 11803,
+   "unsheltered": 22590,
+   "chronic": 8882,
+   "veterans": 3739
+  },
+  {
+   "year": 2015,
+   "total": 41174,
+   "sheltered": 12226,
+   "unsheltered": 28948,
+   "chronic": 14173,
+   "veterans": 4016
+  },
+  {
+   "year": 2016,
+   "total": 43854,
+   "sheltered": 11073,
+   "unsheltered": 32781,
+   "chronic": 13468,
+   "veterans": 2728
+  },
+  {
+   "year": 2017,
+   "total": 52442,
+   "sheltered": 13972,
+   "unsheltered": 38470,
+   "chronic": 16249,
+   "veterans": 4440
+  },
+  {
+   "year": 2018,
+   "total": 49955,
+   "sheltered": 12385,
+   "unsheltered": 37570,
+   "chronic": 13275,
+   "veterans": 3538
+  },
+  {
+   "year": 2019,
+   "total": 56257,
+   "sheltered": 13786,
+   "unsheltered": 42471,
+   "chronic": 15538,
+   "veterans": 3538
+  },
+  {
+   "year": 2020,
+   "total": 63706,
+   "sheltered": 17616,
+   "unsheltered": 46090,
+   "chronic": 24482,
+   "veterans": 3681
+  },
+  {
+   "year": 2021,
+   "total": 17225,
+   "sheltered": 17225,
+   "unsheltered": 0,
+   "chronic": 4215,
+   "veterans": 665
+  },
+  {
+   "year": 2022,
+   "total": 65111,
+   "sheltered": 19233,
+   "unsheltered": 45878,
+   "chronic": 26985,
+   "veterans": 3456
+  },
+  {
+   "year": 2023,
+   "total": 71320,
+   "sheltered": 19013,
+   "unsheltered": 52307,
+   "chronic": 31991,
+   "veterans": 3874
+  },
+  {
+   "year": 2024,
+   "total": 71201,
+   "sheltered": 21692,
+   "unsheltered": 49509,
+   "chronic": 29823,
+   "veterans": 2991
+  },
+  {
+   "year": 2025,
+   "total": 67777,
+   "sheltered": 23362,
+   "unsheltered": 44415,
+   "chronic": 27561,
+   "veterans": 3050
+  }
+ ],
+ "latest": {
+  "year": 2025,
+  "total": 67777,
+  "unsheltered": 44415,
+  "sheltered": 23362,
+  "chronic": 27561
+ },
+ "federal": {
+  "awards": 400,
+  "obligated": 1671750000.0,
+  "per_person_cumulative": 24665.45,
+  "programs": [
+   {
+    "program": "Emergency Solutions Grant Program",
+    "awards": 22,
+    "obligated": 283360000.0
+   },
+   {
+    "program": "Continuum of Care Program",
+    "awards": 186,
+    "obligated": 628490000.0
+   },
+   {
+    "program": "VA Supportive Services for Veteran Families Program",
+    "awards": 89,
+    "obligated": 363900000.0
+   },
+   {
+    "program": "VA Homeless Providers Grant and Per Diem Program",
+    "awards": 60,
+    "obligated": 291390000.0
+   },
+   {
+    "program": "Shelter Plus Care",
+    "awards": 39,
+    "obligated": 89810000.0
+   },
+   {
+    "program": "Youth Homelessness Demonstration Program",
+    "awards": 3,
+    "obligated": 13310000.0
+   },
+   {
+    "program": "Homeless Veterans\u2019 Reintegration Program",
+    "awards": 1,
+    "obligated": 1500000.0
+   }
+  ]
+ },
+ "recipients": [
+  {
+   "name": "HOUSING AUTHORITY OF THE CITY OF LOS ANGELES",
+   "awards": 126,
+   "obligated": 423130000.0
+  },
+  {
+   "name": "THE WORKFORCE INVESTMENT BOARD OF THE CITY OF LOS ANGELES",
+   "awards": 13,
+   "obligated": 249200000.0
+  },
+  {
+   "name": "LOS ANGELES HOMELESS SERVICES AUTHORITY",
+   "awards": 71,
+   "obligated": 225830000.0
+  },
+  {
+   "name": "UNITED STATES VETERANS INITIATIVE",
+   "awards": 35,
+   "obligated": 181020000.0
+  },
+  {
+   "name": "VOLUNTEERS OF AMERICA OF LOS ANGELES",
+   "awards": 33,
+   "obligated": 140870000.0
+  },
+  {
+   "name": "THE SALVATION ARMY",
+   "awards": 27,
+   "obligated": 116170000.0
+  },
+  {
+   "name": "PATH",
+   "awards": 16,
+   "obligated": 65660000.0
+  },
+  {
+   "name": "MENTAL HEALTH AMERICA OF LOS ANGELES",
+   "awards": 14,
+   "obligated": 62610000.0
+  },
+  {
+   "name": "CITY OF SANTA MONICA",
+   "awards": 22,
+   "obligated": 60240000.0
+  },
+  {
+   "name": "NEW DIRECTIONS, INC.",
+   "awards": 8,
+   "obligated": 38570000.0
+  },
+  {
+   "name": "CITY OF LOS ANGELES",
+   "awards": 5,
+   "obligated": 20230000.0
+  },
+  {
+   "name": "STEP UP ON SECOND STREET, INC.",
+   "awards": 7,
+   "obligated": 19140000.0
+  },
+  {
+   "name": "SINGLE ROOM OCCUPANCY HOUSING CORP",
+   "awards": 5,
+   "obligated": 14610000.0
+  },
+  {
+   "name": "VILLAGE FOR VETS",
+   "awards": 5,
+   "obligated": 14300000.0
+  },
+  {
+   "name": "JVS SOCAL",
+   "awards": 4,
+   "obligated": 12910000.0
+  },
+  {
+   "name": "WEINGART CENTER ASSOCIATION",
+   "awards": 2,
+   "obligated": 8040000.0
+  },
+  {
+   "name": "LOS ANGELES, CITY OF",
+   "awards": 2,
+   "obligated": 6330000.0
+  },
+  {
+   "name": "CITY OF PASADENA",
+   "awards": 2,
+   "obligated": 5480000.0
+  },
+  {
+   "name": "CITY OF GLENDALE",
+   "awards": 1,
+   "obligated": 3620000.0
+  },
+  {
+   "name": "SAFE REFUGE",
+   "awards": 1,
+   "obligated": 2080000.0
+  },
+  {
+   "name": "NEW LIFE SOCIAL SERVICES OF ATLANTA CORP",
+   "awards": 1,
+   "obligated": 1710000.0
+  }
+ ],
+ "orgs": [
+  {
+   "name": "People Assisting The Homeless",
+   "city": "Los Angeles",
+   "revenue": 175140000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "THE PEOPLE CONCERN",
+   "city": "SANTA MONICA",
+   "revenue": 117220000.0,
+   "federal": 7050000.0,
+   "awards": 29
+  },
+  {
+   "name": "WEINGART CENTER ASSOCIATION",
+   "city": "LOS ANGELES",
+   "revenue": 89670000.0,
+   "federal": 13850000.0,
+   "awards": 24
+  },
+  {
+   "name": "UNION RESCUE MISSION",
+   "city": "LOS ANGELES",
+   "revenue": 68440000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "UNION STATION HOMELESS SERVICES",
+   "city": "PASADENA",
+   "revenue": 46760000.0,
+   "federal": 143450.0,
+   "awards": 1
+  },
+  {
+   "name": "DEEP GREEN HOUSING AND COMMUNITY DEVELOPMENT",
+   "city": "LOS ANGELES",
+   "revenue": 36280000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "HOMELESS HEALTH CARE LOS ANGELES",
+   "city": "LOS ANGELES",
+   "revenue": 27060000.0,
+   "federal": 2020000.0,
+   "awards": 4
+  },
+  {
+   "name": "LOS ANGELES MISSION INC",
+   "city": "LOS ANGELES",
+   "revenue": 19790000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "MIDNIGHT MISSION",
+   "city": "LOS ANGELES",
+   "revenue": 15150000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "SHELTER PARTNERSHIP INC",
+   "city": "LOS ANGELES",
+   "revenue": 14110000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "ASCENCIA",
+   "city": "GLENDALE",
+   "revenue": 6020000.0,
+   "federal": null,
+   "awards": 1
+  },
+  {
+   "name": "CENTER FOR THE PACIFIC-ASIAN FAMILY, INC.",
+   "city": "LOS ANGELES",
+   "revenue": 5730000.0,
+   "federal": 3330000.0,
+   "awards": 6
+  },
+  {
+   "name": "A STEP TO FREEDOM",
+   "city": "LOS ANGELES",
+   "revenue": 5280000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "SAFE PARKING LA",
+   "city": "LOS ANGELES",
+   "revenue": 4550000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "HOUSING ON MERIT",
+   "city": "LOS ANGELES",
+   "revenue": 3560000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "ABUNDANT BLESSINGS INC",
+   "city": "LOS ANGELES",
+   "revenue": 3180000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "ALEXANDRIA HOUSE",
+   "city": "LOS ANGELES",
+   "revenue": 2440000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "BRYANT TEMPLE AME",
+   "city": "LOS ANGELES",
+   "revenue": 2060000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "THURSDAYS CHILD",
+   "city": "LOS ANGELES",
+   "revenue": 1770000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "Homeless Not Toothless",
+   "city": "Los Angeles",
+   "revenue": 1070000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "Motorcycle Riders For Homeless Parolees",
+   "city": "Los Angeles",
+   "revenue": 986070.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "Selah Neighborhood Homeless Coalition",
+   "city": "Los Angeles",
+   "revenue": 975960.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "AMPLIFI DBA IMAGINE LOS ANGELES INC AND IMAGINE LA",
+   "city": "LOS ANGELES",
+   "revenue": 954420.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "DC DISCIPLESHIP INC",
+   "city": "LOS ANGELES",
+   "revenue": 920860.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "WILLING 2 MOVE FORWARD",
+   "city": "LONG BEACH",
+   "revenue": 859140.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "LONG BEACH RESCUE MISSION FOUNDATION",
+   "city": "LONG BEACH",
+   "revenue": 811970.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "HAMPTON SUPPORTIVE HOUSING INC",
+   "city": "LONG BEACH",
+   "revenue": 641490.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "THE SKID ROW DEVELOPMENT CORPORATION",
+   "city": "LOS ANGELES",
+   "revenue": 582630.0,
+   "federal": 2040000.0,
+   "awards": 2
+  },
+  {
+   "name": "WORLD HARVEST CHARITIES & FAMILY SERVICES",
+   "city": "LOS ANGELES",
+   "revenue": 574540.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "UNSEEN FACES FOUNDATION INC",
+   "city": "LOS ANGELES",
+   "revenue": 537190.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "SHELTER HOPE ENTERPRISES INC",
+   "city": "LOS ANGELES",
+   "revenue": 503620.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "LAVELLE YOUTH HOMES",
+   "city": "LOS ANGELES",
+   "revenue": 479470.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "INTEGRATED RECOVERY NETWORK",
+   "city": "LOS ANGELES",
+   "revenue": 397970.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "SANTA MONICA NEW HOPE COURTYARD APARTMENTS",
+   "city": "GLENDALE",
+   "revenue": 379450.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "REUNIFICATION TRANSITIONAL HOUSING INC",
+   "city": "LOS ANGELES",
+   "revenue": 362560.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "HOLMANS FAMILY ADULT RESIDENTIAL CARE",
+   "city": "LONG BEACH",
+   "revenue": 300000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "RESIDENCY",
+   "city": "LOS ANGELES",
+   "revenue": 293430.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "WATER DROP",
+   "city": "LOS ANGELES",
+   "revenue": 286490.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "PATHWAYS HOUSING FIRST INSTITUTE",
+   "city": "SANTA MONICA",
+   "revenue": 286050.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "URBAN HEALTH INC",
+   "city": "PASADENA",
+   "revenue": 271500.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "CARTER HOUSE INC",
+   "city": "LOS ANGELES",
+   "revenue": 245890.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "NEW IMAGE SHELTER",
+   "city": "LONG BEACH",
+   "revenue": 220460.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "DEYAMPERT HOUSE CORPORATION",
+   "city": "LOS ANGELES",
+   "revenue": 209540.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "WOULD-WORKS INC",
+   "city": "LOS ANGELES",
+   "revenue": 209060.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "FRIENDZ INC",
+   "city": "LOS ANGELES",
+   "revenue": 174730.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "A MEANINGFUL GOAL HOUSING SHELTER INC",
+   "city": "PASADENA",
+   "revenue": 171680.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "Homeless No More Inc",
+   "city": "Los Angeles",
+   "revenue": 166810.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "NEW IMAGE EMERGENCY SHELTER FOR THE HOMELESS, INC.",
+   "city": "LONG BEACH",
+   "revenue": 159420.0,
+   "federal": 71720.0,
+   "awards": 1
+  },
+  {
+   "name": "FRIENDS HELPING FRIENDS SOBERTRANSITIONAL LIVING INC",
+   "city": "LOS ANGELES",
+   "revenue": 156070.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "B M & B ASSOCIATES",
+   "city": "LOS ANGELES",
+   "revenue": 120770.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "TREE HOUSE TRANSITIONAL HOUSING INC",
+   "city": "LOS ANGELES",
+   "revenue": 105260.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "VETERAN SOCIAL SERVICES INC",
+   "city": "LOS ANGELES",
+   "revenue": 101170.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "NEW BEGINNINGS CHRISTIAN DISCIPLESHIP",
+   "city": "LOS ANGELES",
+   "revenue": 88150.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "Cover The Homeless Ministry",
+   "city": "Los Angeles",
+   "revenue": 79060.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "South Los Angeles Homeless Tay And Foster Care Collaborati",
+   "city": "Los Angeles",
+   "revenue": 75000.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "Ashlees Homeless Fund",
+   "city": "Long Beach",
+   "revenue": 61130.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "HOUSE OF POP SQUALLY",
+   "city": "LONG BEACH",
+   "revenue": 52400.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "Westla Homeless",
+   "city": "Los Angeles",
+   "revenue": 52270.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "STEP BY STEP INDEPENDENT AND SOBER LIVING",
+   "city": "LOS ANGELES",
+   "revenue": 49200.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "Us Homeless Vets Inc",
+   "city": "Los Angeles",
+   "revenue": 48360.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "HELP ME CARE AND BOARD",
+   "city": "LOS ANGELES",
+   "revenue": 46170.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "NEIGHBORHOOD IN DEVELOPMENT",
+   "city": "LOS ANGELES",
+   "revenue": 35620.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "AISHA ACADEMY",
+   "city": "LOS ANGELES",
+   "revenue": 31060.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "Healing & Hope 4 Homeless",
+   "city": "Los Angeles",
+   "revenue": 26410.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "I LOVE YOU COMPANY",
+   "city": "LOS ANGELES",
+   "revenue": 17650.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "NEW LEASE ON LIFE TRANSITIONAL SHELTER",
+   "city": "LOS ANGELES",
+   "revenue": 11900.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "AZUSA REFUGE FOUNDATION INC",
+   "city": "LOS ANGELES",
+   "revenue": 7810.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "GIVING BACK FOR BATYA",
+   "city": "LOS ANGELES",
+   "revenue": 7380.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "Flaunt Homeless Foundation",
+   "city": "Los Angeles",
+   "revenue": 7330.0,
+   "federal": null,
+   "awards": 0
+  },
+  {
+   "name": "Homeless Shelter Workshop Inc",
+   "city": "Los Angeles",
+   "revenue": 6120.0,
+   "federal": null,
+   "awards": 0
+  }
+ ],
+ "institutions": [
+  {
+   "name": "Men's Central Jail",
+   "kind": "",
+   "city": "Los Angeles",
+   "status": "open",
+   "beds": 5276
+  },
+  {
+   "name": "North County Correctional Facility",
+   "kind": "",
+   "city": "Castaic",
+   "status": "open",
+   "beds": 4295
+  },
+  {
+   "name": "Santa Rita Jail",
+   "kind": "",
+   "city": "Dublin",
+   "status": "open",
+   "beds": 4000
+  },
+  {
+   "name": "Sierra Conservation Center",
+   "kind": "",
+   "city": "Jamestown",
+   "status": "open",
+   "beds": 3936
+  },
+  {
+   "name": "California Men's Colony",
+   "kind": "",
+   "city": "San Luis Obispo",
+   "status": "open",
+   "beds": 3838
+  },
+  {
+   "name": "Theo Lacy Facility",
+   "kind": "",
+   "city": "Orange",
+   "status": "open",
+   "beds": 3442
+  },
+  {
+   "name": "Ca Substance Abuse Treatment Facility",
+   "kind": "",
+   "city": "Corcoran",
+   "status": "open",
+   "beds": 3424
+  },
+  {
+   "name": "West Valley Detention Center",
+   "kind": "",
+   "city": "Rancho Cucamonga",
+   "status": "open",
+   "beds": 3347
+  },
+  {
+   "name": "Correctional Training Facility",
+   "kind": "",
+   "city": "Soledad",
+   "status": "open",
+   "beds": 3312
+  },
+  {
+   "name": "Mule Creek State Prison",
+   "kind": "",
+   "city": "Ione",
+   "status": "open",
+   "beds": 3284
+  },
+  {
+   "name": "California State Prison, Corcoran",
+   "kind": "",
+   "city": "Corcoran",
+   "status": "open",
+   "beds": 3116
+  },
+  {
+   "name": "San Quentin State Prison",
+   "kind": "",
+   "city": "San Quentin",
+   "status": "open",
+   "beds": 3082
+  },
+  {
+   "name": "Richard J. Donovan Correctional Facility",
+   "kind": "",
+   "city": "",
+   "status": "open",
+   "beds": 2992
+  },
+  {
+   "name": "R J Donovan Correctional Facility",
+   "kind": "",
+   "city": "San Diego",
+   "status": "open",
+   "beds": 2992
+  },
+  {
+   "name": "Wasco State Prison",
+   "kind": "",
+   "city": "Wasco",
+   "status": "open",
+   "beds": 2984
+  },
+  {
+   "name": "California Institution for Men",
+   "kind": "",
+   "city": "Chino",
+   "status": "open",
+   "beds": 2976
+  },
+  {
+   "name": "Northern California Women's Facility",
+   "kind": "",
+   "city": "Stockton",
+   "status": "closed",
+   "beds": 2951
+  },
+  {
+   "name": "California Health Care Facility",
+   "kind": "",
+   "city": "",
+   "status": "open",
+   "beds": 2951
+  },
+  {
+   "name": "Avenal State Prison",
+   "kind": "",
+   "city": "Avenal",
+   "status": "open",
+   "beds": 2920
+  },
+  {
+   "name": "California Correctional Institution",
+   "kind": "",
+   "city": "Tehachapi",
+   "status": "open",
+   "beds": 2783
+  },
+  {
+   "name": "North Kern State Prison",
+   "kind": "",
+   "city": "Delano",
+   "status": "open",
+   "beds": 2694
+  },
+  {
+   "name": "California State Prison, Solano",
+   "kind": "",
+   "city": "",
+   "status": "open",
+   "beds": 2610
+  },
+  {
+   "name": "Elmwood Correctional Complex",
+   "kind": "",
+   "city": "Milpitas",
+   "status": "open",
+   "beds": 2600
+  },
+  {
+   "name": "California City Correctional Center",
+   "kind": "",
+   "city": "California City",
+   "status": "partial",
+   "beds": 2560
+  },
+  {
+   "name": "California Rehabilitation Center",
+   "kind": "",
+   "city": "Norco",
+   "status": "open",
+   "beds": 2491
+  },
+  {
+   "name": "Salinas Valley State Prison",
+   "kind": "",
+   "city": "Soledad",
+   "status": "open",
+   "beds": 2452
+  },
+  {
+   "name": "Kern Valley State Prison",
+   "kind": "",
+   "city": "Delano",
+   "status": "open",
+   "beds": 2448
+  },
+  {
+   "name": "Pelican Bay State Prison",
+   "kind": "",
+   "city": "Crescent City",
+   "status": "open",
+   "beds": 2380
+  },
+  {
+   "name": "California Medical Facility",
+   "kind": "",
+   "city": "Vacaville",
+   "status": "open",
+   "beds": 2361
+  },
+  {
+   "name": "High Desert State Prison",
+   "kind": "",
+   "city": "Susanville",
+   "status": "open",
+   "beds": 2324
+  }
+ ],
+ "laws": [
+  {
+   "instrument": "Bill to repeal the Housing First mandate and criminalize sleeping outs",
+   "kind": "",
+   "year": 2025
+  },
+  {
+   "instrument": "Housing First mandate in state law, with the 2025 repeal attempt defea",
+   "kind": "",
+   "year": 2025
+  },
+  {
+   "instrument": "2024-25 statewide legislation: Gloria Johnson Act-style anti-criminali",
+   "kind": "",
+   "year": 2025
+  },
+  {
+   "instrument": "2024-25 statewide legislation: non-Cicero statewide anti-homeless meas",
+   "kind": "",
+   "year": 2025
+  },
+  {
+   "instrument": "Statewide restriction: Panhandling -- statewide",
+   "kind": "",
+   "year": 2021
+  },
+  {
+   "instrument": "Statewide restriction: Camping in public -- statewide",
+   "kind": "",
+   "year": 2021
+  },
+  {
+   "instrument": "Statewide restriction: Camping in public -- particular public places",
+   "kind": "",
+   "year": 2021
+  },
+  {
+   "instrument": "Statewide restriction: Sitting / lying down in public -- particular pu",
+   "kind": "",
+   "year": 2021
+  },
+  {
+   "instrument": "Statewide restriction: Loitering / loafing in particular public places",
+   "kind": "",
+   "year": 2021
+  },
+  {
+   "instrument": "Statewide restriction: Standing in roadway (solicitation / pedestrian)",
+   "kind": "",
+   "year": 2021
+  },
+  {
+   "instrument": "State fund supporting local housing trust funds",
+   "kind": "",
+   "year": 2006
+  },
+  {
+   "instrument": "Emergency evaluation / emergency detention statute",
+   "kind": "",
+   "year": null
+  },
+  {
+   "instrument": "Inpatient civil commitment statute",
+   "kind": "",
+   "year": null
+  },
+  {
+   "instrument": "Substance use disorder named as a basis for civil commitment",
+   "kind": "",
+   "year": null
+  },
+  {
+   "instrument": "Outpatient (assisted outpatient) commitment statute",
+   "kind": "",
+   "year": null
+  },
+  {
+   "instrument": "Treatment Advocacy Center recommended statutory amendments",
+   "kind": "",
+   "year": null
+  },
+  {
+   "instrument": "Statewide criminalization bill introduced and not passed",
+   "kind": "",
+   "year": null
+  }
+ ]
+}

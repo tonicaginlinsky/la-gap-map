@@ -1,0 +1,379 @@
+{
+ "meta": {
+  "title": "LA Gap Map graph export",
+  "source": "https://github.com/tonicaginlinsky/la-gap-map",
+  "repo": "https://github.com/tonicaginlinsky/la-gap-map",
+  "generatedAt": "2026-12-29",
+  "note": "Model kin: the UK Gap Map graph model (gapmap.uk/data/graph.json), which is itself kin to Discourse Graphs and DSV's Outcomes Graph.",
+  "counts": {
+   "nodes": 21,
+   "edges": 40
+  }
+ },
+ "nodes": [
+  {
+   "id": "outcome:auditable-path",
+   "type": "outcome",
+   "title": "An auditable path from street to housing",
+   "desc": "For any person counted in the CoC, the public record shows the offers made, the placements achieved or missed, and the cost of each \u2014 provider by provider, clearance by clearance."
+  },
+  {
+   "id": "outcome:every-dollar",
+   "type": "outcome",
+   "title": "Every public dollar in one ledger",
+   "desc": "Federal, state, county and city spending on homelessness in one source-linked ledger, attributed to the places the money actually reaches, auditable by any resident."
+  },
+  {
+   "id": "outcome:single-owner",
+   "type": "outcome",
+   "title": "One accountable owner of the system",
+   "desc": "A binding settlement between the city and the county that names one owner of the end-to-end system, with one data standard and published performance framework."
+  },
+  {
+   "id": "domain:data-accountability",
+   "type": "domain",
+   "title": "Data and accountability",
+   "hue": 150
+  },
+  {
+   "id": "domain:money-funding",
+   "type": "domain",
+   "title": "Money and funding",
+   "hue": 42
+  },
+  {
+   "id": "domain:shelter-housing",
+   "type": "domain",
+   "title": "Shelter and housing",
+   "hue": 205
+  },
+  {
+   "id": "domain:health-institutions",
+   "type": "domain",
+   "title": "Health and institutions",
+   "hue": 280
+  },
+  {
+   "id": "domain:law-criminalization",
+   "type": "domain",
+   "title": "Law and criminalization",
+   "hue": 4
+  },
+  {
+   "id": "domain:coordination",
+   "type": "domain",
+   "title": "Coordination and governance",
+   "hue": 235
+  },
+  {
+   "id": "gap:no-total-spending-ledger",
+   "type": "gap",
+   "number": 1,
+   "title": "No ledger of total public spending on homelessness: state, city and county money invisible",
+   "rank": 5,
+   "permission": "build-now",
+   "status": "candidate"
+  },
+  {
+   "id": "gap:no-provider-outcomes",
+   "type": "gap",
+   "number": 2,
+   "title": "No provider-level outcomes: no organisation is credited with a housing placement",
+   "rank": 4,
+   "permission": "build-together",
+   "status": "candidate"
+  },
+  {
+   "id": "gap:no-public-shelter-bed-status",
+   "type": "gap",
+   "number": 3,
+   "title": "No public real-time shelter capacity: 23,362 people sheltered, bed status invisible",
+   "rank": 4,
+   "permission": "build-together",
+   "status": "candidate"
+  },
+  {
+   "id": "gap:no-single-accountable-owner",
+   "type": "gap",
+   "number": 4,
+   "title": "No single accountable owner: city and county at odds over who runs the system",
+   "rank": 4,
+   "permission": "state-led",
+   "status": "candidate"
+  },
+  {
+   "id": "gap:no-continuous-by-name-registry",
+   "type": "gap",
+   "number": 5,
+   "title": "No continuous by-name register: the count is one night a year",
+   "rank": 4,
+   "permission": "state-led",
+   "status": "candidate"
+  },
+  {
+   "id": "gap:no-county-psychiatric-bed-register",
+   "type": "gap",
+   "number": 6,
+   "title": "No county-level psychiatric bed register: capacity data state-wide, one LA institution in the top 30",
+   "rank": 4,
+   "permission": "state-led",
+   "status": "candidate"
+  },
+  {
+   "id": "gap:no-jail-discharge-pipeline",
+   "type": "gap",
+   "number": 7,
+   "title": "No named pipeline from county jail beds to housing: discharge to the street untracked",
+   "rank": 3,
+   "permission": "state-led",
+   "status": "candidate"
+  },
+  {
+   "id": "gap:no-place-of-performance-map",
+   "type": "gap",
+   "number": 8,
+   "title": "No place-of-performance map: 400 federal awards plotted at recipient headquarters",
+   "rank": 3,
+   "permission": "build-now",
+   "status": "candidate"
+  },
+  {
+   "id": "gap:no-cost-per-placement-metric",
+   "type": "gap",
+   "number": 9,
+   "title": "No cost-per-housing-placement metric: spend and outcomes never meet",
+   "rank": 3,
+   "permission": "build-together",
+   "status": "candidate"
+  },
+  {
+   "id": "gap:no-clearance-outcome-chain",
+   "type": "gap",
+   "number": 10,
+   "title": "No clearance-to-housing outcome chain: encampment operations documented, outcomes never",
+   "rank": 3,
+   "permission": "build-together",
+   "status": "candidate"
+  },
+  {
+   "id": "gap:no-provider-financial-register",
+   "type": "gap",
+   "number": 11,
+   "title": "No consolidated financial register for the largest providers: revenue, federal awards and pay never in one place",
+   "rank": 3,
+   "permission": "build-now",
+   "status": "candidate"
+  },
+  {
+   "id": "gap:no-municipal-criminalization-inventory",
+   "type": "gap",
+   "number": 12,
+   "title": "No municipal criminalization inventory: state law catalogued, county cities unexamined",
+   "rank": 2,
+   "permission": "build-now",
+   "status": "candidate"
+  }
+ ],
+ "edges": [
+  {
+   "from": "gap:no-total-spending-ledger",
+   "to": "domain:money-funding",
+   "type": "in-domain"
+  },
+  {
+   "from": "gap:no-total-spending-ledger",
+   "to": "gap:no-cost-per-placement-metric",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-total-spending-ledger",
+   "to": "gap:no-place-of-performance-map",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-total-spending-ledger",
+   "to": "gap:no-provider-financial-register",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-provider-outcomes",
+   "to": "domain:data-accountability",
+   "type": "in-domain"
+  },
+  {
+   "from": "gap:no-provider-outcomes",
+   "to": "gap:no-cost-per-placement-metric",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-provider-outcomes",
+   "to": "gap:no-clearance-outcome-chain",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-provider-outcomes",
+   "to": "gap:no-provider-financial-register",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-public-shelter-bed-status",
+   "to": "domain:shelter-housing",
+   "type": "in-domain"
+  },
+  {
+   "from": "gap:no-public-shelter-bed-status",
+   "to": "gap:no-continuous-by-name-registry",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-public-shelter-bed-status",
+   "to": "gap:no-cost-per-placement-metric",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-single-accountable-owner",
+   "to": "domain:coordination",
+   "type": "in-domain"
+  },
+  {
+   "from": "gap:no-single-accountable-owner",
+   "to": "gap:no-jail-discharge-pipeline",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-single-accountable-owner",
+   "to": "gap:no-clearance-outcome-chain",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-single-accountable-owner",
+   "to": "gap:no-county-psychiatric-bed-register",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-continuous-by-name-registry",
+   "to": "domain:data-accountability",
+   "type": "in-domain"
+  },
+  {
+   "from": "gap:no-continuous-by-name-registry",
+   "to": "gap:no-public-shelter-bed-status",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-continuous-by-name-registry",
+   "to": "gap:no-clearance-outcome-chain",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-county-psychiatric-bed-register",
+   "to": "domain:health-institutions",
+   "type": "in-domain"
+  },
+  {
+   "from": "gap:no-county-psychiatric-bed-register",
+   "to": "gap:no-jail-discharge-pipeline",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-county-psychiatric-bed-register",
+   "to": "gap:no-single-accountable-owner",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-jail-discharge-pipeline",
+   "to": "domain:health-institutions",
+   "type": "in-domain"
+  },
+  {
+   "from": "gap:no-jail-discharge-pipeline",
+   "to": "gap:no-county-psychiatric-bed-register",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-jail-discharge-pipeline",
+   "to": "gap:no-single-accountable-owner",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-place-of-performance-map",
+   "to": "domain:data-accountability",
+   "type": "in-domain"
+  },
+  {
+   "from": "gap:no-place-of-performance-map",
+   "to": "gap:no-total-spending-ledger",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-place-of-performance-map",
+   "to": "gap:no-cost-per-placement-metric",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-cost-per-placement-metric",
+   "to": "domain:shelter-housing",
+   "type": "in-domain"
+  },
+  {
+   "from": "gap:no-cost-per-placement-metric",
+   "to": "gap:no-provider-outcomes",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-cost-per-placement-metric",
+   "to": "gap:no-total-spending-ledger",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-cost-per-placement-metric",
+   "to": "gap:no-public-shelter-bed-status",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-clearance-outcome-chain",
+   "to": "domain:coordination",
+   "type": "in-domain"
+  },
+  {
+   "from": "gap:no-clearance-outcome-chain",
+   "to": "gap:no-provider-outcomes",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-clearance-outcome-chain",
+   "to": "gap:no-continuous-by-name-registry",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-clearance-outcome-chain",
+   "to": "gap:no-single-accountable-owner",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-provider-financial-register",
+   "to": "domain:money-funding",
+   "type": "in-domain"
+  },
+  {
+   "from": "gap:no-provider-financial-register",
+   "to": "gap:no-total-spending-ledger",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-provider-financial-register",
+   "to": "gap:no-provider-outcomes",
+   "type": "see-also"
+  },
+  {
+   "from": "gap:no-municipal-criminalization-inventory",
+   "to": "domain:law-criminalization",
+   "type": "in-domain"
+  },
+  {
+   "from": "gap:no-municipal-criminalization-inventory",
+   "to": "gap:no-single-accountable-owner",
+   "type": "see-also"
+  }
+ ]
+}

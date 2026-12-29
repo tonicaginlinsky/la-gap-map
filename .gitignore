@@ -1,0 +1,6 @@
+# geocoder cache (recreatable, but not part of the map's data layer)
+.cache/
+
+# local scratch
+*.log
+.DS_Store

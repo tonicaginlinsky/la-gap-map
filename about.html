@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · LA Gap Map</title>
+<meta name="description" content="How the LA Gap Map is made: sources, method, review cadence, parity checks.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="container wide navrow">
+    <a class="logo" href="index.html"><span class="chev">&gt;_</span> la-gap-map <span class="cursor">█</span></a>
+    <nav class="main mono">
+      <a href="gaps.html">gaps</a>
+      <a href="map.html">map</a>
+      <a href="outcomes.html">outcomes</a>
+      <a href="domains.html">domains</a>
+      <a class="active" href="about.html">about</a>
+      <a href="manifesto.html">manifesto</a>
+      <a class="btn" href="https://logos.co/activist-leader-steward">Run a Circle</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container wide" style="padding-top:40px; max-width:860px; margin-left:auto; margin-right:auto; padding-left:24px; padding-right:24px">
+  <h1 style="font-size:36px">How the map is made</h1>
+
+  <p style="color:#c6ccc7">
+    The LA Gap Map is a map of <b>concrete, fillable gaps</b> in the Los Angeles
+    homelessness system: missing datasets, ledgers, registers, protocols and
+    accountable owners. Each entry links the problem to <em>what would fill it</em>
+    and to sources. The reader we have in mind is a builder, funder, organiser
+    or official asking: what is missing here, and what could I make or fix?
+  </p>
+
+  <p style="color:#c6ccc7">
+    The map is modelled on the <a href="https://www.gapmap.uk/">UK Gap Map</a>, which is modelled on
+    <a href="https://www.gap-map.org/">Convergent Research's R&amp;D gap map</a>. We borrow the structure —
+    bounded domains, curated entries, typed sources, honest limitations —
+    and point it at one city's one system.
+  </p>
+
+  <section style="padding:22px 0">
+    <p class="sec-kicker">source of truth</p>
+    <h2 style="font-size:22px">One brief, compiled, then extended</h2>
+    <p style="color:#c6ccc7">
+      Every number on this site traces to a single published document: the
+      <a href="https://github.com/0xSero/homeless-atlas/blob/master/reports/los-angeles.md">homeless-atlas
+      Los Angeles brief</a> (generated 2026-11-21), which compiles HUD
+      point-in-time counts, USAspending award records, ProPublica 990 data,
+      institution tables, and statute inventories — every row source-linked
+      by the atlas project. The gaps are derived from what that brief can
+      and cannot say; the <a href="data/facts.json">facts layer</a> reproduces its tables and
+      <b>asserts parity</b> against its headline figures (400 awards, $1.67B,
+      67,777 counted, $24.67K per person) before anything ships.
+    </p>
+    <p style="color:#c6ccc7">
+      Where the map plots things geographically (institutions, cities, the
+      CoC boundary), the geometry comes from the atlas project's own data
+      exports. Where it plots organisations, addresses are geocoded with the
+      US Census geocoder, and the cryptic limitation is printed on the map:
+      <em>awards are attributed by recipient address</em> — the gap №008 is the
+      exact entry that says so.
+    </p>
+  </section>
+
+  <section style="padding:22px 0">
+    <p class="sec-kicker">the audit layer</p>
+    <h2 style="font-size:22px">Claims are typed, sourced, dated</h2>
+    <p style="color:#c6ccc7">
+      Every dossier folds out its claims: each claim carries its source
+      (a URL, usually to the primary document), its source label, and an
+      as-of date. Weak attributions are flagged rather than hidden. Every
+      entry carries a review-by date driven by its horizon: quarterly for
+      short-horizon entries, six-monthly for mid, annual for long. Past
+      its review-by date, an entry is badged stale rather than silently
+      trusted. Corrections are public, in the git history.
+    </p>
+  </section>
+
+  <section style="padding:22px 0">
+    <p class="sec-kicker">non-partisan</p>
+    <h2 style="font-size:22px">An inventory, not advocacy</h2>
+    <p style="color:#c6ccc7">
+      Entries are written to be factually acceptable to readers across the
+      political spectrum: <em>publish the ledger</em>, <em>name the accountable owner</em>,
+      <em>report clearance outcomes</em> have no party. Where a proposed fill carries
+      its own risks (new data systems, new publication duties), the entry
+      says so. The aim is the same as the UK map's: an evidence-backed
+      inventory that any side can cite.
+    </p>
+  </section>
+
+  <section style="padding:22px 0">
+    <p class="sec-kicker">data</p>
+    <h2 style="font-size:22px">Download everything</h2>
+    <p style="color:#c6ccc7">
+      The whole dataset is downloadable: <a href="data/gaps.json">gaps.json</a>,
+      <a href="data/domains.json">domains.json</a>, <a href="data/outcomes.json">outcomes.json</a>,
+      <a href="data/graph.json">graph.json</a> (typed node-and-edge graph, Discourse-Graphs
+      shape), <a href="data/facts.json">facts.json</a>, and the map layers under
+      <a href="data/map/">data/map/</a>. The generation scripts live in the repo's
+      <a href="https://github.com/tonicaginlinsky/la-gap-map/tree/main/scripts">scripts/</a>
+      directory — the site is the data, and the data is reproducible.
+    </p>
+  </section>
+
+  <section style="padding:22px 0">
+    <p class="sec-kicker">who is behind this</p>
+    <h2 style="font-size:22px">A Los Angeles Circle project</h2>
+    <p style="color:#c6ccc7">
+      The map is a <b>Logos Los Angeles Circle</b> initiative — the same register
+      as the UK Gap Map's London Circle. The <a href="manifesto.html">manifesto</a> explains why.
+      Get involved, propose a gap or correct an entry on
+      <a href="https://github.com/tonicaginlinsky/la-gap-map">GitHub</a>. Start where you live.
+    </p>
+    <blockquote>
+      The gaps you can see from your own street are not on this map yet,
+      because nobody has documented them. Be the first to name one.
+    </blockquote>
+  </section>
+</div>
+
+<footer class="site">
+  <div class="container wide cols">
+    <div>
+      <h4>the map</h4>
+      <a href="gaps.html">all gaps</a> · <a href="map.html">geographic map</a> ·
+      <a href="outcomes.html">outcomes</a> · <a href="domains.html">domains</a>
+    </div>
+    <div>
+      <h4>data</h4>
+      <a href="data/gaps.json">gaps.json</a> · <a href="data/domains.json">domains.json</a> ·
+      <a href="data/graph.json">graph.json</a> · <a href="data/facts.json">facts.json</a>
+    </div>
+    <div>
+      <h4>about</h4>
+      <a href="about.html">method</a> · <a href="manifesto.html">manifesto</a> ·
+      <a href="https://github.com/tonicaginlinsky/la-gap-map">github</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

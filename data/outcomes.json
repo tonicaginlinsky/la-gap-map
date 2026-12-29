@@ -1,0 +1,37 @@
+[
+ {
+  "slug": "auditable-path",
+  "title": "An auditable path from street to housing",
+  "desc": "For any person counted in the CoC, the public record shows the offers made, the placements achieved or missed, and the cost of each — provider by provider, clearance by clearance.",
+  "blocks": [
+   "no-provider-outcomes",
+   "no-public-shelter-bed-status",
+   "no-continuous-by-name-registry",
+   "no-cost-per-placement-metric",
+   "no-clearance-outcome-chain",
+   "no-jail-discharge-pipeline",
+   "no-county-psychiatric-bed-register"
+  ]
+ },
+ {
+  "slug": "every-dollar",
+  "title": "Every public dollar in one ledger",
+  "desc": "Federal, state, county and city spending on homelessness in one source-linked ledger, attributed to the places the money actually reaches, auditable by any resident.",
+  "blocks": [
+   "no-total-spending-ledger",
+   "no-place-of-performance-map",
+   "no-cost-per-placement-metric",
+   "no-provider-financial-register"
+  ]
+ },
+ {
+  "slug": "single-owner",
+  "title": "One accountable owner of the system",
+  "desc": "A binding settlement between the city and the county that names one owner of the end-to-end system, with one data standard and published performance framework.",
+  "blocks": [
+   "no-single-accountable-owner",
+   "no-jail-discharge-pipeline",
+   "no-municipal-criminalization-inventory"
+  ]
+ }
+]

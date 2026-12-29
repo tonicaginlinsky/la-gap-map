@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suggest a gap · LA Gap Map</title>
+<meta name="description" content="Name a gap in the Los Angeles homelessness system. Verified against primary sources before it appears.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="container wide navrow">
+    <a class="logo" href="index.html"><span class="chev">&gt;_</span> la-gap-map <span class="cursor">█</span></a>
+    <nav class="main mono">
+      <a href="gaps.html">gaps</a>
+      <a href="map.html">map</a>
+      <a href="outcomes.html">outcomes</a>
+      <a href="domains.html">domains</a>
+      <a href="about.html">about</a>
+      <a href="manifesto.html">manifesto</a>
+      <a class="btn" href="https://logos.co/activist-leader-steward">Run a Circle</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container" style="padding-top:48px; max-width:760px; margin-left:auto; margin-right:auto; padding-left:24px; padding-right:24px">
+  <h1 style="font-size:36px">Suggest a gap</h1>
+  <p class="lead">
+    The map holds what contributors have documented, nothing more.
+    Suggestions are verified against primary sources before they appear.
+  </p>
+
+  <div class="panel" style="margin-top:26px; padding:22px">
+    <h3 style="font-size:13px">what makes an entry a checkable brief</h3>
+    <p style="color:#c6ccc7">
+      An entry earns its place by naming something <b>checkable</b>:
+    </p>
+    <ul style="color:var(--muted); padding-left:20px">
+      <li><b style="color:#c6ccc7">what is missing</b> — the absent mechanism, named precisely</li>
+      <li><b style="color:#c6ccc7">why it matters</b> — what is capped while it stays open</li>
+      <li><b style="color:#c6ccc7">what would fill it</b> — a concrete fill, costed where possible</li>
+      <li><b style="color:#c6ccc7">sources</b> — every factual claim carries a primary link</li>
+    </ul>
+    <p class="cmt" style="font-family:var(--mono); color:var(--muted-2); font-size:12px">
+      // the best suggestions are the ones visible from your own street, your own work, your own data
+    </p>
+  </div>
+
+  <div style="margin-top:24px">
+    <a class="btn" id="issue-btn" href="#">file it on github →</a>
+    <p class="mono" style="color:var(--muted-2); font-size:12px; margin-top:12px">
+      no account needed to read · filing uses github ·
+      every suggestion lands as a public issue and is verified against its sources before curation
+    </p>
+  </div>
+
+  <div class="panel amber" style="margin-top:26px">
+    <div class="panel" style="background:transparent; border:none; padding:0; margin:0">
+      <h3 style="color:var(--amber)">or take a gap instead</h3>
+      <p style="color:#c6ccc7">
+        Four entries need no permission at all.
+        <a href="gaps.html?filter=build-now#gaps">build-now →</a>
+      </p>
+    </div>
+  </div>
+</div>
+
+<footer class="site">
+  <div class="container wide cols">
+    <div>
+      <h4>the map</h4>
+      <a href="gaps.html">all gaps</a> · <a href="map.html">geographic map</a> ·
+      <a href="outcomes.html">outcomes</a> · <a href="domains.html">domains</a>
+    </div>
+    <div>
+      <h4>about</h4>
+      <a href="about.html">method</a> · <a href="manifesto.html">manifesto</a> ·
+      <a href="https://github.com/tonicaginlinsky/la-gap-map">github</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+<script>
+  const params = new URLSearchParams(location.search);
+  const subject = params.get("subject") || "";
+  const body = [
+    "## what is missing",
+    "",
+    "## why it matters",
+    "",
+    "## what would fill it",
+    "",
+    "## sources",
+    "- ",
+  ].join("\n");
+  document.getElementById("issue-btn").href =
+    `${REF.ISSUES}?title=${encodeURIComponent((subject || "suggest a gap") + " — new entry")}&body=${encodeURIComponent(body)}`;
+</script>
+</body>
+</html>

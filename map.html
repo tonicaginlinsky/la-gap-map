@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map · LA Gap Map</title>
+<meta name="description" content="The geography of the Los Angeles homelessness system: CoC boundary, institutions, cities, and recipient organisations.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  #map { background: #0d120f; }
+  .leaflet-control-layers { background: #131a16; color: var(--text); border: 1px solid var(--border-2); border-radius: 6px; font-family: var(--sans); font-size: 12.5px; }
+  .leaflet-control-layers label { color: #c6ccc7; }
+  .leaflet-control-zoom a { background: #131a16; color: var(--mint); border-color: var(--border-2); }
+  .leaflet-control-attribution { background: rgba(11,14,12,.8) !important; color: #5f6962; font-size: 10px; }
+  .leaflet-control-attribution a { color: #7d8a82; }
+  .gl-layer { background: #131a16 !important; color: var(--text) !important; border-color: var(--border-2) !important; font-family: var(--sans); font-size: 12.5px; }
+  .gl-layer:focus { box-shadow: none; }
+</style>
+</head>
+<body>
+
+<header class="site" style="position:static">
+  <div class="container wide navrow">
+    <a class="logo" href="index.html"><span class="chev">&gt;_</span> la-gap-map <span class="cursor">█</span></a>
+    <nav class="main mono">
+      <a href="gaps.html">gaps</a>
+      <a class="active" href="map.html">map</a>
+      <a href="outcomes.html">outcomes</a>
+      <a href="domains.html">domains</a>
+      <a href="about.html">about</a>
+      <a href="manifesto.html">manifesto</a>
+      <a class="btn" href="https://logos.co/activist-leader-steward">Run a Circle</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container wide" style="padding-top:34px">
+  <h1 style="font-size:34px">The geography of the system</h1>
+  <p class="lead">
+    The CoC boundary, the institutions inside it, its cities — and where the
+    federal money's recipients sit. <span style="color:var(--muted-2)">One layer is deliberately honest about
+    what it can't show; see the caveat below.</span>
+  </p>
+</div>
+
+<div class="container wide" style="margin-top:20px">
+  <div id="map"></div>
+  <div class="map-legend">
+    <span><span class="dot" style="background:var(--red)"></span>jail / detention</span>
+    <span><span class="dot" style="background:var(--purple)"></span>psychiatric</span>
+    <span><span class="dot" style="background:var(--indigo)"></span>other institution</span>
+    <span><span class="dot" style="background:var(--blue)"></span>city (size = population)</span>
+    <span><span class="dot" style="background:var(--mint)"></span>federal-award recipient (size = obligations)</span>
+    <span><span class="dot" style="background:transparent; border:1.5px solid var(--mint)"></span>CoC boundary (CA-600)</span>
+  </div>
+  <div class="map-caveat">
+    ⚠ The recipient layer plots award money at the organisation's own address.
+    The atlas brief states it plainly: <em>"awards are attributed by recipient address…
+    its money may be spent elsewhere."</em> A place-of-performance re-attribution is
+    <a href="gap.html?id=8" style="color:#e8d9a0">gap №008 — open, permissionless</a>.
+  </div>
+</div>
+
+<footer class="site" style="margin-top:0">
+  <div class="container wide cols">
+    <div>
+      <h4>the map</h4>
+      <a href="gaps.html">all gaps</a> · <a href="map.html">geographic map</a> ·
+      <a href="outcomes.html">outcomes</a> · <a href="domains.html">domains</a>
+    </div>
+    <div>
+      <h4>data</h4>
+      <a href="data/gaps.json">gaps.json</a> · <a href="data/map/coc-ca600.geojson">coc boundary</a> ·
+      <a href="data/map/orgs-la.geojson">org layer</a> · <a href="data/map/facilities-la.geojson">facilities</a>
+    </div>
+    <div>
+      <h4>about</h4>
+      <a href="about.html">method</a> · <a href="manifesto.html">manifesto</a> ·
+      <a href="suggest.html">suggest a gap</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(async () => {
+  const [coc, orgs, facs, places] = await Promise.all([
+    getJSON("data/map/coc-ca600.geojson"),
+    getJSON("data/map/orgs-la.geojson"),
+    getJSON("data/map/facilities-la.geojson"),
+    getJSON("data/map/places-la.geojson"),
+  ]);
+
+  const map = L.map("map", { zoomControl: true }).fitBounds([[32.8, -118.95], [34.83, -117.64]]);
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; <a href="https://carto.com/">CARTO</a>',
+    subdomains: "abcd", maxZoom: 19,
+  }).addTo(map);
+
+  const layers = {};
+
+  layers.boundary = L.geoJSON(coc, {
+    style: { color: "#43d18c", weight: 1.4, fillColor: "#43d18c", fillOpacity: 0.05 },
+  }).bindTooltip("Los Angeles City & County CoC (CA-600)", { sticky: true }).addTo(map);
+
+  layers.orgs = L.geoJSON(orgs, {
+    pointToLayer: (f, ll) => {
+      const p = f.properties;
+      const r = p.federal_obligated ? 3.5 + Math.log10(p.federal_obligated / 1e5) : 4;
+      return L.circleMarker(ll, {
+        radius: Math.max(3.5, Math.min(16, r)),
+        color: "#43d18c", weight: 1.2, fillColor: "#43d18c", fillOpacity: 0.55,
+      });
+    },
+  }).bindPopup((layer) => {
+    const p = layer.feature.properties;
+    return `<b>${p.name}</b><br>
+      ${p.city}, CA<br>
+      revenue (990): ${p.revenue ? fmtMoney(p.revenue) : "not published"}<br>
+      federal awards: ${p.federal_awards ?? 0} · ${p.federal_obligated ? fmtMoney(p.federal_obligated) : "not published"}<br>
+      <span class="mono" style="font-size:10.5px; color:#8c948e">${esc(p.matched)}</span>`;
+  }).addTo(map);
+
+  const kindColor = (k) => (k || "").includes("psych") ? "#c0a8e0"
+    : (k || "").includes("jail") ? "#e07a6a" : "#a0aeec";
+  layers.facilities = L.geoJSON(facs, {
+    pointToLayer: (f, ll) => {
+      const p = f.properties;
+      const r = (p.beds ? Math.log10(p.beds + 1) : 1) + 3;
+      return L.circleMarker(ll, {
+        radius: Math.min(15, r),
+        color: kindColor(p.kind), weight: 1.2,
+        fillColor: kindColor(p.kind), fillOpacity: 0.42,
+      });
+    },
+  }).bindPopup((layer) => {
+    const p = layer.feature.properties;
+    return `<b>${p.name}</b><br>${p.kind || "facility"} · <span class="${p.status}">${p.status}</span><br>
+      beds: ${p.beds ?? "—"} · ${p.city ?? ""}, CA`;
+  }).addTo(map);
+
+  layers.places = L.geoJSON(places, {
+    pointToLayer: (f, ll) => {
+      const p = f.properties;
+      return L.circleMarker(ll, {
+        radius: Math.max(2.5, Math.min(11, Math.sqrt(p.pop || 0) / 90)),
+        color: "#7fc4e8", weight: 1, fillColor: "#7fc4e8", fillOpacity: 0.4,
+      });
+    },
+  }).bindPopup((layer) => {
+    const p = layer.feature.properties;
+    return `<b>${p.name}${p.state ? ", " + p.state : ""}</b><br>population: ${fmtNum(p.pop)}`;
+  });
+
+  L.control.layers(null, {
+    "CoC boundary": layers.boundary,
+    "federal-award recipients": layers.orgs,
+    "institutions (jails · psych)": layers.facilities,
+    "cities (population)": layers.places,
+  }, { position: "topright", collapsed: false }).addTo(map);
+})();
+</script>
+</body>
+</html>

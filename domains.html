@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Domains · LA Gap Map</title>
+<meta name="description" content="Six domains of the Los Angeles homelessness system, each with a landscape note and its gaps.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="container wide navrow">
+    <a class="logo" href="index.html"><span class="chev">&gt;_</span> la-gap-map <span class="cursor">█</span></a>
+    <nav class="main mono">
+      <a href="gaps.html">gaps</a>
+      <a href="map.html">map</a>
+      <a href="outcomes.html">outcomes</a>
+      <a class="active" href="domains.html">domains</a>
+      <a href="about.html">about</a>
+      <a href="manifesto.html">manifesto</a>
+      <a class="btn" href="https://logos.co/activist-leader-steward">Run a Circle</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container wide" style="padding-top:40px">
+  <h1 style="font-size:36px">Six domains</h1>
+  <p class="lead">Bounded domains; curated entries. Same structure as the
+    <a href="https://www.gapmap.uk/domains/">UK map's domain layer</a> — pointed at one system.</p>
+  <div id="domains" style="margin-top:26px"></div>
+</div>
+
+<footer class="site">
+  <div class="container wide cols">
+    <div>
+      <h4>the map</h4>
+      <a href="gaps.html">all gaps</a> · <a href="map.html">geographic map</a> ·
+      <a href="outcomes.html">outcomes</a> · <a href="domains.html">domains</a>
+    </div>
+    <div>
+      <h4>data</h4>
+      <a href="data/gaps.json">gaps.json</a> · <a href="data/domains.json">domains.json</a> ·
+      <a href="data/graph.json">graph.json</a>
+    </div>
+    <div>
+      <h4>about</h4>
+      <a href="about.html">method</a> · <a href="manifesto.html">manifesto</a> ·
+      <a href="suggest.html">suggest a gap</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+<script>
+(async () => {
+  const [domains, gaps] = await Promise.all([
+    getJSON("data/domains.json"), getJSON("data/gaps.json"),
+  ]);
+  document.getElementById("domains").innerHTML = domains.map((d) => {
+    const own = gaps.filter((g) => g.domain === d.slug);
+    return `
+    <section id="${d.slug}" style="padding:26px 0; border-top:1px solid var(--border)">
+      <h2 style="font-family:var(--sans); font-size:22px; margin-bottom:6px">
+        <span class="dot" style="background:hsl(${d.hue} 45% 55%)"></span>${esc(d.name)}
+        <span class="mono" style="font-size:12.5px; color:var(--muted-2); font-weight:400">${own.length} gap${own.length === 1 ? "" : "s"}</span>
+      </h2>
+      <p style="color:var(--muted); max-width:72ch">${esc(d.landscape)}</p>
+      <div>
+        ${own.sort(byNumber).map((g) => `
+          <div style="display:flex; gap:12px; align-items:baseline; margin:8px 0">
+            <span class="mono" style="color:var(--muted-2); font-size:11.5px">№${String(g.number).padStart(3, "0")}</span>
+            <a href="gap.html?id=${g.number}" style="font-size:15px">${esc(g.title)}</a>
+            <span class="mono ${UCLASS(g.rank)}" style="font-size:11px">u${g.rank}</span>
+          </div>`).join("")}
+      </div>
+    </section>`;
+  }).join("");
+})();
+</script>
+</body>
+</html>

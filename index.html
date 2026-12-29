@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The LA Gap Map</title>
+<meta name="description" content="A public audit of what the Los Angeles homelessness system is missing. 12 sourced dossiers across 6 domains — by a Logos Los Angeles Circle initiative.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="container wide navrow">
+    <a class="logo" href="index.html"><span class="chev">&gt;_</span> la-gap-map <span class="cursor">█</span></a>
+    <nav class="main mono">
+      <a href="gaps.html">gaps</a>
+      <a href="map.html">map</a>
+      <a href="outcomes.html">outcomes</a>
+      <a href="domains.html">domains</a>
+      <a href="about.html">about</a>
+      <a href="manifesto.html">manifesto</a>
+      <a class="btn" href="https://logos.co/activist-leader-steward">Run a Circle</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container wide hero">
+  <div class="hero-grid">
+    <div>
+      <p class="statline mono" id="statline">loading…</p>
+      <h1>The LA Gap Map</h1>
+      <p class="attribution">a <a href="manifesto.html">Logos Los Angeles Circle</a> initiative →</p>
+      <p class="lead">
+        A public audit of what the Los Angeles homelessness system is missing.
+        <span id="n-gaps">12</span> entries document absent instruments, datasets
+        and mechanisms across <span id="n-domains">6</span> domains. Each one says
+        what is missing, why it matters, what would fill it, and who can start.
+      </p>
+      <p style="margin-top:22px">
+        <a class="btn" href="gaps.html">explore all <span id="n-gaps-2">12</span> gaps</a>
+        &nbsp;<a class="btn ghost" href="about.html">how the map is made →</a>
+      </p>
+    </div>
+    <div class="terminal">
+      <div class="cmt">// live: sources verified against the atlas brief</div>
+      <div><span class="tag">[brief]</span> homeless-atlas los-angeles.md <span class="dim">→ 2026-11-21</span></div>
+      <div><span class="tag">[count]</span> 67,777 homeless · 44,415 unsheltered <span class="dim">№ 2025</span></div>
+      <div><span class="tag">[money]</span> $1.67B federal · 400 awards <span class="dim">· city/county: absent</span></div>
+      <div><span class="tag">[gap]</span> no-total-spending-ledger <span class="dim">→ №001</span></div>
+      <div><span class="tag">[gap]</span> no-provider-outcomes <span class="dim">→ №002</span></div>
+      <div><span class="tag">[ship]</span> <span class="bar">waiting for the first attempt</span></div>
+      <div>&gt;<span class="cursor">█</span></div>
+    </div>
+  </div>
+</div>
+
+<section class="alt">
+  <div class="container wide">
+    <p class="sec-kicker">what the map documents<span style="float:right">every entry a checkable brief</span></p>
+    <h2>Every entry names something missing — and a way to fill it</h2>
+    <div class="hero-grid" style="grid-template-columns:1fr; gap:0;">
+      <p class="lead">
+        Around $1.67B of federal awards, a county with two of the largest jail
+        facilities in the state — and the public record cannot say who gets
+        housed, what a placement costs, or where the money is actually spent.
+        Each dossier in this map holds its evidence, its sources and a
+        concrete, mostly costed, fill.
+      </p>
+      <p class="lead" style="color:var(--muted-2)">
+        Underneath sits an audit layer: claims are typed, sourced and dated;
+        entries carry review-by dates; where the map is wrong, the
+        correction is public, in the git history. Modelled on the <a href="https://www.gapmap.uk/">UK Gap Map</a>,
+        which is modelled on <a href="https://www.gap-map.org/">Convergent Research's gap map</a>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container wide">
+    <p class="sec-kicker">build your own future<span style="float:right">three tiers · permission is mostly optional</span></p>
+    <h2>Pick a tier</h2>
+    <div class="tier-grid" id="tiers"><!-- js --></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container wide">
+    <p class="sec-kicker" id="ways">ways in<span style="float:right">the loop runs on github · no account needed to read</span></p>
+    <h2>Four ways to work the map</h2>
+    <div class="tier-grid">
+      <div class="tier-card build-now">
+        <span class="badge">take a gap</span>
+        <div class="tier-title">Build the missing piece</div>
+        <p>Take any entry through its first step and post milestones. The pipeline runs open → in build → shipped, and a ship gets verified before it counts. Four entries need no permission at all.</p>
+        <a class="btn ghost" href="gaps.html?filter=build-now#gaps">find a gap →</a>
+      </div>
+      <div class="tier-card build-together">
+        <span class="badge">suggest one</span>
+        <div class="tier-title">Name what's missing</div>
+        <p>The map holds what contributors have documented, nothing more. Suggestions are verified against primary sources before they appear. 88 cities are still unexamined.</p>
+        <a class="btn ghost" href="suggest.html">suggest a gap →</a>
+      </div>
+      <div class="tier-card state-led">
+        <span class="badge">challenge a claim</span>
+        <div class="tier-title">File a correction</div>
+        <p>Every dossier folds out its claims, sources and checking dates. A weak source or a wrong figure is a bug; file it on the entry's issue thread and the fix lands in git history.</p>
+        <a class="btn ghost" href="gaps.html#gaps">open an entry →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container wide">
+    <p class="sec-kicker">browse by domain<span style="float:right" id="domain-total"></span></p>
+    <h2>Six domains</h2>
+    <div class="domain-grid" id="domain-row"><!-- js --></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container wide">
+    <p class="sec-kicker">the numbers this map stands on<span style="float:right">source: homeless-atlas, generated 2026-11-21</span></p>
+    <h2>What the brief says</h2>
+    <div class="facts-strip" id="facts"><!-- js --></div>
+    <p class="mono" style="color:var(--muted-2); font-size:12px">
+      every figure links to its public source in the <a href="about.html">method note</a> ·
+      award totals are cumulative, not annual ·
+      <span id="pit-note"></span>
+    </p>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="container wide cols">
+    <div>
+      <h4>the map</h4>
+      <a href="gaps.html">all gaps</a> · <a href="map.html">geographic map</a> ·
+      <a href="outcomes.html">outcomes</a> · <a href="domains.html">domains</a>
+    </div>
+    <div>
+      <h4>data</h4>
+      <a href="data/gaps.json">gaps.json</a> · <a href="data/domains.json">domains.json</a> ·
+      <a href="data/graph.json">graph.json</a> · <a href="data/facts.json">facts.json</a> ·
+      <a href="data/map/coc-ca600.geojson">coc boundary</a>
+    </div>
+    <div>
+      <h4>about</h4>
+      <a href="about.html">method</a> · <a href="manifesto.html">manifesto</a> ·
+      <a href="suggest.html">suggest a gap</a> · <a href="https://github.com/tonicaginlinsky/la-gap-map">github</a>
+    </div>
+    <div>
+      <h4>kin</h4>
+      <a href="https://www.gapmap.uk/">uk gap map</a> · <a href="https://github.com/0xSero/homeless-atlas">homeless-atlas</a> ·
+      <a href="https://logos.co/activist-leader-steward">logos circles</a>
+    </div>
+  </div>
+  <p style="margin-top:16px; color:var(--muted-2)">
+    free to use, free to copy, free to improve — the parallel is built, not announced.
+  </p>
+</footer>
+
+<script src="js/app.js"></script>
+<script>
+(async () => {
+  const [gaps, domains, facts] = await Promise.all([
+    getJSON("data/gaps.json"), getJSON("data/domains.json"), getJSON("data/facts.json"),
+  ]);
+
+  document.getElementById("statline").innerHTML =
+    `<b>${gaps.length} gaps</b> · 0 in build · 0 shipped`;
+  document.getElementById("n-gaps").textContent = gaps.length;
+  document.getElementById("n-gaps-2").textContent = gaps.length;
+  document.getElementById("n-domains").textContent = domains.length;
+
+  // tiers
+  const tiers = {
+    "build-now": { title: "Start this week", txt:
+        "No permission needed. A competent team could start any of these now; the entry is the product brief.",
+        link: "gaps.html?filter=build-now#gaps", cta: "browse them →" },
+    "build-together": { title: "Open the dialogue", txt:
+        "No new law: these need a willing LAHSA, county department or city office at the table. Each carries a ready-made ask.",
+        link: "gaps.html?filter=build-together#gaps", cta: "the standing offer →" },
+    "state-led": { title: "Apply the pressure", txt:
+        "Only the county or the state can ship these — but evidence, prototypes and asking loudly are permissionless.",
+        link: "gaps.html?filter=state-led#gaps", cta: "ways to act →" },
+  };
+  const countOf = (perm) => gaps.filter((g) => g.permission === perm).length;
+  document.getElementById("tiers").innerHTML = Object.entries(tiers)
+    .map(([k, t]) => `
+      <div class="tier-card ${k}">
+        <span class="badge">${k} · ${countOf(k)}</span>
+        <div class="tier-title">${t.title}</div>
+        <p>${t.txt}</p>
+        <a class="btn ghost" href="${t.link}">${t.cta}</a>
+      </div>`).join("");
+
+  // domains
+  document.getElementById("domain-total").textContent = `${domains.length} domains · ${gaps.length} gaps`;
+  document.getElementById("domain-row").innerHTML = domains
+    .map((d) => {
+      const n = gaps.filter((g) => g.domain === d.slug).length;
+      return `<a class="domain-card" href="domains.html#${d.slug}" style="display:block">
+        <span class="dot" style="background:hsl(${d.hue} 45% 55%)"></span>
+        <span class="dname">${esc(d.shortName)}</span>
+        <span class="dcount">${n} gap${n === 1 ? "" : "s"}</span>
+        <div class="dland">${esc(d.landscape.split(". ")[0])}.</div>
+      </a>`;
+    }).join("");
+
+  // facts strip
+  const L = facts.latest;
+  const pit = facts.pit.filter((p) => p.total);
+  const first = pit[0], last = pit[pit.length - 1];
+  const delta = last.total - first.total;
+  document.getElementById("facts").innerHTML = [
+    { v: fmtNum(L.total), l: "counted homeless · 2025" },
+    { v: fmtNum(L.unsheltered), l: "unsheltered · 2025" },
+    { v: fmtNum(L.sheltered), l: "in shelter · 2025" },
+    { v: fmtMoney(facts.federal.obligated), l: "federal awards" },
+    { v: `${facts.federal.awards}`, l: "awards tracked" },
+    { v: `$${fmtNum(Math.round(facts.federal.per_person_cumulative))}`, l: "per person · cumulative" },
+  ].map((f) => `<div class="fact"><div class="v">${f.v}</div><div class="l">${f.l}</div></div>`).join("");
+  document.getElementById("pit-note").textContent =
+    `count series ${first.year}→${last.year}: ${fmtNum(first.total)} → ${fmtNum(last.total)} (${delta >= 0 ? "+" : ""}${(delta / first.total * 100).toFixed(1)}%) — a change in count is not automatically a change on the street`;
+})();
+</script>
+</body>
+</html>
